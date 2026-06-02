@@ -1,0 +1,95 @@
+{
+  "$schema": "https://agentskills.io/skills-lock.schema.json",
+  "version": "1.0",
+  "generated": "2026-06-02T00:00:00Z",
+  "skills": [
+    {
+      "name": "ofc-angular-developer",
+      "description": "Generates Angular code and provides architectural guidance. Trigger when creating projects, components, or services, or for best practices on reactivity (signals, linkedSignal, resource), forms, dependency injection, routing, SSR, accessibility (ARIA), animations, styling (component styles, Tailwind CSS), testing, or CLI tooling.",
+      "source": "skin-angular-official",
+      "path": "skin-angular-official/angular-developer",
+      "license": "MIT",
+      "metadata": {
+        "author": "Copyright 2026 Google LLC",
+        "version": "1.0"
+      },
+      "targets": [".claude/skills", ".agents/skills", ".copilot/skills", ".github/skills"]
+    },
+    {
+      "name": "ofc-angular-new-app",
+      "description": "Creates a new Angular app using the Angular CLI. This skill should be used whenever a user wants to create a new Angular application and contains important guidelines for how to effectively create a modern Angular application.",
+      "source": "skin-angular-official",
+      "path": "skin-angular-official/angular-new-app",
+      "license": "MIT",
+      "metadata": {
+        "author": "Angular Team @ Google",
+        "version": "1.0"
+      },
+      "targets": [".claude/skills", ".agents/skills", ".copilot/skills", ".github/skills"]
+    },
+    {
+      "name": "ag-angular",
+      "description": "Modern Angular (v20+) expert with deep knowledge of Signals, Standalone Components, Zoneless applications, SSR/Hydration, and reactive patterns.",
+      "source": "skin-antigravity",
+      "path": "skin-antigravity/angular",
+      "risk": "safe",
+      "date_added": "2026-02-27",
+      "targets": [".claude/skills", ".agents/skills", ".copilot/skills", ".github/skills"]
+    },
+    {
+      "name": "ag-angular-best-practices",
+      "description": "Angular performance optimization and best practices guide. Use when writing, reviewing, or refactoring Angular code for optimal performance, bundle size, and rendering efficiency.",
+      "source": "skin-antigravity",
+      "path": "skin-antigravity/angular-best-practices",
+      "risk": "safe",
+      "date_added": "2026-02-27",
+      "targets": [".claude/skills", ".agents/skills", ".copilot/skills", ".github/skills"]
+    },
+    {
+      "name": "ag-angular-state-management",
+      "description": "Master modern Angular state management with Signals, NgRx, and RxJS. Use when setting up global state, managing component stores, choosing between state solutions, or migrating from legacy patterns.",
+      "source": "skin-antigravity",
+      "path": "skin-antigravity/angular-state-management",
+      "risk": "safe",
+      "date_added": "2026-02-27",
+      "targets": [".claude/skills", ".agents/skills", ".copilot/skills", ".github/skills"]
+    },
+    {
+      "name": "ag-angular-ui-patterns",
+      "description": "Modern Angular UI patterns for loading states, error handling, and data display. Use when building UI components, handling async data, or managing component states.",
+      "source": "skin-antigravity",
+      "path": "skin-antigravity/angular-ui-patterns",
+      "risk": "safe",
+      "date_added": "2026-02-27",
+      "targets": [".claude/skills", ".agents/skills", ".copilot/skills", ".github/skills"]
+    },
+    {
+      "name": "md-angular-coding-standards",
+      "description": "Angular TypeScript coding standards with scalable, high-performance patterns for file organization, naming conventions, and type safety.",
+      "source": "skin-mindrally",
+      "path": "skin-mindrally/angular",
+      "targets": [".claude/skills", ".agents/skills", ".copilot/skills", ".github/skills"]
+    },
+    {
+      "name": "md-angular-development",
+      "description": "Expert guidance for Angular and TypeScript development focused on scalable, high-performance web applications.",
+      "source": "skin-mindrally",
+      "path": "skin-mindrally/angular-development",
+      "targets": [".claude/skills", ".agents/skills", ".copilot/skills", ".github/skills"]
+    },
+    {
+      "name": "md-clean-architecture",
+      "description": "Guidelines for implementing Clean Architecture patterns in Flutter and Go applications, with emphasis on separation of concerns, dependency rules, and testability.",
+      "source": "skin-mindrally",
+      "path": "skin-mindrally/clean-architecture",
+      "targets": [".claude/skills", ".agents/skills", ".copilot/skills", ".github/skills"]
+    },
+    {
+      "name": "md-front-end-developer",
+      "description": "Senior Front-End Developer expertise in ReactJS, NextJS, JavaScript, TypeScript, HTML, CSS, and modern UI/UX frameworks.",
+      "source": "skin-mindrally",
+      "path": "skin-mindrally/front-end-developer",
+      "targets": [".claude/skills", ".agents/skills", ".copilot/skills", ".github/skills"]
+    }
+  ]
+}
