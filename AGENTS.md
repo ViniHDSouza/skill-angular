@@ -12,12 +12,11 @@ Fonte: [github.com/ViniHDSouza/skill-angular](https://github.com/ViniHDSouza/ski
 
 ## Visão Geral
 
-Este repositório contém uma coleção de skills focadas no ecossistema Angular moderno (v20+). As skills são distribuídas em quatro diretórios espelhados para compatibilidade com diferentes plataformas de agentes:
+Este repositório contém uma coleção de skills focadas no ecossistema Angular moderno (v20+). As skills são distribuídas em três diretórios espelhados para compatibilidade com diferentes plataformas de agentes:
 
 - `.claude/skills/` — Claude Code
-- `.agents/skills/` — Agentes genéricos
-- `.copilot/skills/` — GitHub Copilot
-- `.github/skills/` — GitHub
+- `.agents/skills/` — Agentes genéricos (OpenCode)
+- `.copilot/skills/` — GitHub Copilot (VS Code)
 
 O conteúdo é idêntico em todos os diretórios. Os diretórios `skin-*` na raiz contêm as fontes originais de cada skill.
 
@@ -35,9 +34,6 @@ O conteúdo é idêntico em todos os diretórios. Os diretórios `skin-*` na rai
 | **State Management** | `ag-angular-state-management` |
 | **UI Patterns** | `ag-angular-ui-patterns` |
 | **Coding Standards** | `md-angular-coding-standards`, `md-angular-development` |
-| **Não-Angular (genéricos)** | `md-clean-architecture`*, `md-front-end-developer`* |
-
-> \* `md-clean-architecture` cobre Flutter e Go (não Angular). `md-front-end-developer` cobre React/NextJS (não Angular). Ambas foram incluídas no repositório mas não são skills Angular.
 
 ---
 
@@ -46,7 +42,7 @@ O conteúdo é idêntico em todos os diretórios. Os diretórios `skin-*` na rai
 ### ofc-angular-developer
 - **Descrição:** Gera código Angular e fornece orientação arquitetural. Skill oficial do Angular Team @ Google.
 - **Quando usar:** Ao criar projetos, componentes ou serviços Angular, ou para boas práticas sobre reatividade (signals, linkedSignal, resource), formulários, dependency injection, routing, SSR, acessibilidade (ARIA), animações, styling (Tailwind CSS), testes ou tooling CLI.
-- **Referências (37 arquivos):**
+- **Referências (36 arquivos):**
   - **Componentes:** `references/components.md`, `references/inputs.md`, `references/outputs.md`, `references/host-elements.md`, `references/component-styling.md`
   - **Reatividade:** `references/signals-overview.md`, `references/linked-signal.md`, `references/resource.md`, `references/effects.md`
   - **Formulários:** `references/signal-forms.md`, `references/template-driven-forms.md`, `references/reactive-forms.md`
@@ -122,27 +118,15 @@ O conteúdo é idêntico em todos os diretórios. Os diretórios `skin-*` na rai
 - **Sobreposição:** Conteúdo muito similar ao `md-angular-coding-standards`. As regras são complementares.
 - **Fonte:** MindRally
 
-### md-clean-architecture
-- **Descrição:** Guidelines para Clean Architecture em aplicações Flutter e Go.
-- **⚠️ Nota:** Esta skill NÃO é sobre Angular. Cobre Flutter (com flutter_bloc, Freezed, Dartz) e Go backend. Foi incluída no repositório mas seu conteúdo é para outro ecossistema.
-- **Fonte:** MindRally
-
-### md-front-end-developer
-- **Descrição:** Expertise em ReactJS, NextJS, JavaScript, TypeScript, HTML, CSS e frameworks UI modernos (TailwindCSS, Shadcn, Radix).
-- **⚠️ Nota:** Esta skill NÃO é sobre Angular. Cobre React/NextJS. Foi incluída no repositório mas seu conteúdo é para outro ecossistema.
-- **Fonte:** MindRally
-
 ---
 
-## Classificação por Origem (skills-lock.json)
+## Classificação por Origem
 
 | Origem | Skills |
 |--------|--------|
 | **skin-angular-official** (Google LLC, MIT) | `ofc-angular-developer`, `ofc-angular-new-app` |
 | **skin-antigravity** | `ag-angular`, `ag-angular-best-practices`, `ag-angular-state-management`, `ag-angular-ui-patterns` |
-| **skin-mindrally** | `md-angular-coding-standards`, `md-angular-development`, `md-clean-architecture`*, `md-front-end-developer`* |
-
-> \* Skills não relacionadas a Angular.
+| **skin-mindrally** | `md-angular-coding-standards`, `md-angular-development` |
 
 ---
 
@@ -153,7 +137,7 @@ Existem múltiplas skills que cobrem Angular com diferentes focos:
 | Skill | Foco | Nível |
 |-------|------|-------|
 | `ofc-angular-new-app` | **Criação de projeto** — bootstrap com Angular CLI, flags, Tailwind | Scaffolding |
-| `ofc-angular-developer` | **Referência oficial** — 37 arquivos de referência cobrindo toda a API Angular | Referência/Implementação |
+| `ofc-angular-developer` | **Referência oficial** — 36 arquivos de referência cobrindo toda a API Angular | Referência/Implementação |
 | `ag-angular` | **Expert guide** — Signals, Standalone, Zoneless, SSR, DI, Routing, Testing | Implementação avançada |
 | `ag-angular-best-practices` | **Performance** — 8 categorias priorizadas por impacto | Otimização |
 | `ag-angular-state-management` | **Estado** — Signals, NgRx, RxJS, migração | State Management |
@@ -165,15 +149,14 @@ Existem múltiplas skills que cobrem Angular com diferentes focos:
 
 ## Regras para Agentes
 
-1. **`ofc-angular-developer` é a skill de referência primária.** Contém 37 arquivos de referência oficiais do Google cobrindo toda a API Angular. Consultar as referências correspondentes ao tópico antes de gerar código.
+1. **`ofc-angular-developer` é a skill de referência primária.** Contém 36 arquivos de referência oficiais do Google cobrindo toda a API Angular. Consultar as referências correspondentes ao tópico antes de gerar código.
 2. **Sempre rodar `ng build` após gerar código** (conforme `ofc-angular-developer`).
 3. **Para criar projetos novos:** usar `ofc-angular-new-app` e seguir o workflow de 5 passos.
 4. **Para performance:** consultar `ag-angular-best-practices` — as categorias são priorizadas por impacto (CRITICAL > HIGH > MEDIUM > LOW).
 5. **Para state management:** consultar `ag-angular-state-management` e seguir os critérios de seleção (Signal Services vs NgRx).
 6. **Para UI patterns:** consultar `ag-angular-ui-patterns` — nunca engolir erros silenciosamente, sempre desabilitar botões durante operações async.
-7. **`md-clean-architecture` e `md-front-end-developer` NÃO são skills Angular.** Não aplicar a projetos Angular.
-8. **Preferir Signals sobre RxJS** para estado local e derivado. Usar RxJS para HTTP requests, event streams e flows async complexos (conforme tabela em `ag-angular`).
-9. **Preferir Signal Forms** para formulários em projetos Angular v21+ (conforme `ofc-angular-developer`).
+7. **Preferir Signals sobre RxJS** para estado local e derivado. Usar RxJS para HTTP requests, event streams e flows async complexos (conforme tabela em `ag-angular`).
+8. **Preferir Signal Forms** para formulários em projetos Angular v21+ (conforme `ofc-angular-developer`).
 
 ---
 
