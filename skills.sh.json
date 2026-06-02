@@ -1,0 +1,32 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Official (Google)",
+      "description": "Skills oficiais do Angular Team @ Google — desenvolvimento e criação de projetos.",
+      "skills": [
+        "ofc-angular-developer",
+        "ofc-angular-new-app"
+      ]
+    },
+    {
+      "title": "Expert",
+      "description": "Angular moderno (v20+), Signals, performance, gerenciamento de estado e padrões de UI.",
+      "skills": [
+        "ag-angular",
+        "ag-angular-best-practices",
+        "ag-angular-state-management",
+        "ag-angular-ui-patterns"
+      ]
+    },
+    {
+      "title": "Standards",
+      "description": "Padrões de código TypeScript, organização de arquivos e convenções de desenvolvimento Angular.",
+      "skills": [
+        "md-angular-coding-standards",
+        "md-angular-development"
+      ]
+    }
+  ]
+}
