@@ -1,5 +1,5 @@
 ---
-name: Desenvolvimento Angular
+name: "angular-development/Desenvolvimento Angular"
 description: Expert guidance for Angular and TypeScript development focused on scalable, high-performance web applications
 ---
 

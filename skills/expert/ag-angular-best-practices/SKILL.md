@@ -1,5 +1,5 @@
 ---
-name: Boas Práticas Angular
+name: "angular-best-practices/Boas Práticas Angular"
 description: "Angular performance optimization and best practices guide. Use when writing, reviewing, or refactoring Angular code for optimal performance, bundle size, and rendering efficiency."
 risk: safe
 source: self

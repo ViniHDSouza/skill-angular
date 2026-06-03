@@ -1,5 +1,5 @@
 ---
-name: "Padrões de UI"
+name: "angular-ui-patterns/Padrões de UI"
 description: "Modern Angular UI patterns for loading states, error handling, and data display. Use when building UI components, handling async data, or managing component states."
 risk: safe
 source: self

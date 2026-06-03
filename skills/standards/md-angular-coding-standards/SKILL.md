@@ -1,5 +1,5 @@
 ---
-name: "Padrões de Código Angular"
+name: "angular-coding-standards/Padrões de Código Angular"
 description: Angular TypeScript coding standards with scalable, high-performance patterns for file organization, naming conventions, and type safety
 ---
 
